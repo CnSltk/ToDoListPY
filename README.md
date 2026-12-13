@@ -1,23 +1,30 @@
-In order for the project to run properly you need to import json, colorama(Fore,Style,init), datetime
+# To-Do List (CLI)
 
-Tasks are saved automatically to tasks.json and loaded everytime the project is launched.
+A simple command-line to-do app in Python. Add tasks, organize them with tags and priorities, and keep track of what's done. Tasks are saved automatically.
 
-What the Project Does:
-Add tasks with description, due date, and priority
-Filter tasks by priority, due date, tag, or keyword
-Tag your tasks for easy organization
-Mark tasks as completed
-Delete tasks
-Automatically saves to tasks.json after each update
-Color-coded priorities using colorama
+## Features
+- Add tasks with a **description, due date, priority and tags**
+- Filter tasks by **priority, due date, tag or keyword**
+- Mark tasks as **completed**
+- Delete tasks
+- **Color-coded priorities** in the terminal
+- Saves to `tasks.json` after every change and loads it on startup
+- Clear error messages for bad input, using custom exceptions:
+  - `InvalidDateError`
+  - `InvalidPriorityError`
+  - `TaskNotFoundError`
 
-Example entry:
-Description: e.g., Submit project report
-Due Date: e.g., 2025-07-01
-Priority: High / Medium / Low
-Tags: e.g., work, urgent
+## Example task
+| Field | Example |
+|---|---|
+| Description | Submit project report |
+| Due date | 2025-07-01 (format: YYYY-MM-DD) |
+| Priority | Low / Medium / High |
+| Tags | work, urgent |
 
-Custom Exceptions Used in the Project:
-InvalidDateError
-InvalidPriorityError
-TaskNotFoundError
+## Run it
+```bash
+pip install colorama
+python main.py
+```
+Then choose an option from the menu.
